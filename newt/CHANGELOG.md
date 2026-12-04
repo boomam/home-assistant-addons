@@ -8,6 +8,10 @@ The letter & number are bug fix releases where said issue is not with Newt, but 
 
 # Change Log
 
+## Newt 1.21.0
+* Updated Newt from 1.20.1 to 1.21.0
+
+
 ## Newt 1.20.1.a
 * Removed deprecated architectures from deployment.
 
