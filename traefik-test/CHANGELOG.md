@@ -8,6 +8,10 @@ The letter & number are bug fix releases where said issue is not with Traefik, b
 
 # Change Log
 
+## Traefik 3.8.2
+* Updated Traefik from 3.8.1 to 3.8.2
+
+
 ## Traefik 3.8.1
 * Updated Traefik from 3.8.0 to 3.8.1
 
