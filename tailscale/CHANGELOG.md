@@ -9,6 +9,9 @@ The letter & number are bug fix releases where said issue is not with Tailscale,
 
 -----
 # Tailscale
+## Tailscale 1.106.6
+* Updated Tailscale from 1.106.4 to 1.106.6
+
 ## Tailscale 1.106.4
 * Updated Tailscale from 1.106.3 to 1.106.4
 
