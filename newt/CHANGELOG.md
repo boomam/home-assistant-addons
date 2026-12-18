@@ -8,6 +8,10 @@ The letter & number are bug fix releases where said issue is not with Newt, but 
 
 # Change Log
 
+## Newt 1.22.2
+* Updated Newt from 1.22.1 to 1.22.2
+
+
 ## Newt 1.22.1
 * Updated Newt from 1.21.0 to 1.22.1
 
